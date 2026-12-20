@@ -18,12 +18,32 @@ The program defines a class `Demo` with:
 3. Define the `__del__` method:
    - Print a message indicating the object is being destroyed.
 4. Outside the class:
-   - Create an instance of the `Demo` class.
-   - Delete the object using the `del` keyword.
+   -
 ## Program
-Add code Here
+class Demo:
+    
+    def __init__(self):
+    
+        self.status = "Alive"
+        
+        print("Object Status:", self.status)
+
+   
+    def __del__(self):
+    
+        print("Object is being destroyed.")
+
+
+obj = Demo()
+
+del obj
+
 
 ## 🧪 Output
 
+Object Status: Alive
+Object is being destroyed.
+
 ## Result
+Successfully Solved
 
